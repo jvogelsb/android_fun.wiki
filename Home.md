@@ -16,6 +16,7 @@ App Ideas
   * yahtzee
   * sudoku
   * blackjack
+  * speed card game.
   * pong
   * breakout
   * tetris
