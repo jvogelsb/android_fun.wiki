@@ -1,5 +1,16 @@
 Welcome to the android_fun wiki!
 
+Apps that notify us on the phone.
+
+Development areas of interest
+* Database
+* Networking
+* Touch / screen control
+* back-end (cloud) AWS/Google
+* Camera
+* Sensors (accelerometer, gps)
+
+
 App Ideas
 * Simple game
   * yahtzee
@@ -15,6 +26,7 @@ App Ideas
 * Utility
   * Light controller app
   * EV station overview from other apps
+     * Trip tracker, Starting SOC, ending SOC at charger, miles, miles/kwh, time
   * Recipe card holder
   * Basic Vivint app direct to hub.
   * Social media posting app (@rateyourcharge for example)
@@ -22,6 +34,7 @@ App Ideas
      * https://developer.twitter.com/en/docs/twitter-api/tweets/manage-tweets/api-reference/post-tweets
   * Dividend tracking app
      * When and what a stock dividend pay.
-
+  * Magnifier w/ camera
+  
 
 
