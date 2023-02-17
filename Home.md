@@ -8,6 +8,7 @@ Development areas of interest
 * Touch / screen control
 * back-end (cloud) AWS/Google
 * Camera
+* Graphics, assets
 * Sensors (accelerometer, gps)
 
 
