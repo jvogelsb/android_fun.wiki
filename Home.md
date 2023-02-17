@@ -41,6 +41,7 @@ App Ideas
   * Dividend tracking app
      * When and what a stock dividend pay.
   * Magnifier w/ camera
+  * business card holder and presenter (share my own card)
   
 
 
