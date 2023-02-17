@@ -20,6 +20,10 @@ App Ideas
   * breakout
   * tetris
   * boggle
+  * battleship
+  * Uno
+  * Peer to Peer against someone (any of the above)
+
 * Tracking
   * Weight lifting tracker
   * golf scoring
